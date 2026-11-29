@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artin Elhamirad</title>
+  <meta name="description" content="Artin Elhamirad: Ph.D. student in Electrical & Computer Engineering at Worcester Polytechnic Institute, working on trustworthy and resilient AI for 6G wireless networks.">
+  <meta property="og:title" content="Artin Elhamirad">
+  <meta property="og:description" content="Trustworthy and resilient AI for 6G · TRAIN Lab, Worcester Polytechnic Institute">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rtn-e.github.io/">
+  <meta property="og:image" content="https://rtn-e.github.io/assets/photo-1.jpg">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131517" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23c2410c'/%3E%3Ctext x='32' y='42' font-family='Menlo,monospace' font-weight='600' font-size='26' text-anchor='middle' fill='%23ffffff'%3EAE%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="ident">
+          <h1 class="name">Artin Elhamirad</h1>
+          <p class="role">Ph.D. Student <span aria-hidden="true">·</span> Electrical &amp; Computer Engineering <span aria-hidden="true">·</span> Worcester Polytechnic Institute</p>
+        </div>
+
+        <!-- Causal graph: cell load (L) confounds PRB allocation and throughput (T); channel quality (γ) also drives T. -->
+        <svg class="dag" viewBox="0 0 180 112" role="img" aria-labelledby="dag-title">
+          <title id="dag-title">Causal graph: cell load affects both resource-block allocation and throughput, and channel quality also affects throughput</title>
+          <defs>
+            <marker id="dag-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path class="dag-head" d="M0 1L10 5L0 9z"/></marker>
+            <marker id="dag-arrow-do" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path class="dag-head do" d="M0 1L10 5L0 9z"/></marker>
+          </defs>
+          <line class="dag-edge" x1="20" y1="35" x2="20" y2="75" marker-end="url(#dag-arrow)"/>
+          <line class="dag-edge" x1="160" y1="35" x2="160" y2="75" marker-end="url(#dag-arrow)"/>
+          <line class="dag-edge" x1="33.3" y1="26.9" x2="144.9" y2="84.2" marker-end="url(#dag-arrow)"/>
+          <line class="dag-edge do" x1="35" y1="92" x2="143" y2="92" marker-end="url(#dag-arrow-do)"/>
+          <text class="dag-note" x="92" y="104">do(PRB)</text>
+          <circle class="dag-node" cx="20" cy="20" r="15"/>
+          <circle class="dag-node" cx="160" cy="20" r="15"/>
+          <circle class="dag-node" cx="20" cy="92" r="15"/>
+          <circle class="dag-node out" cx="160" cy="92" r="15"/>
+          <text class="dag-label" x="20" y="20">L</text>
+          <text class="dag-label" x="160" y="20">γ</text>
+          <text class="dag-label" x="20" y="92">PRB</text>
+          <text class="dag-label out" x="160" y="92">T</text>
+        </svg>
+      </div>
+      <nav class="tabs" aria-label="Sections">
+        <a href="#home">Home</a>
+        <a href="#publications">Publications</a>
+        <a href="#cv">CV</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ============================ HOME ============================ -->
+      <section class="tab" data-tab="home" aria-label="Home">
+        <div class="home-grid">
+
+          <aside class="profile">
+            <figure class="portrait">
+              <div class="portrait-frame">
+                <img class="slide front" src="assets/photo-1.jpg" width="780" height="1040" data-caption="fig. 1: Artin Elhamirad, NYC" alt="Artin Elhamirad standing in a New York City street at night, with lit billboards behind him">
+                <img class="slide back" src="assets/photo-2.jpg" width="675" height="900" data-caption="fig. 2: waiting for convergence" alt="Artin Elhamirad seated in a white hoodie in front of a wall lit in orange">
+              </div>
+              <figcaption>
+                <span class="cap-text">fig. 1: Artin Elhamirad, NYC</span>
+                <span class="photo-dots" role="group" aria-label="Photos">
+                  <button type="button" class="dot" aria-label="Show photo 1" aria-pressed="true"></button>
+                  <button type="button" class="dot" aria-label="Show photo 2" aria-pressed="false"></button>
+                </span>
+              </figcaption>
+            </figure>
+
+            <ul class="links">
+              <li><a href="mailto:aelhamirad@wpi.edu"><span>Email</span><span class="arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="https://scholar.google.com/citations?user=YiA-ZMUAAAAJ&amp;hl=en" target="_blank" rel="noopener"><span>Google Scholar</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.linkedin.com/in/artin-elhamirad-991195327/" target="_blank" rel="noopener"><span>LinkedIn</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/Rtn-e" target="_blank" rel="noopener"><span>GitHub</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+              <li><a href="#cv"><span>CV</span><span class="arrow" aria-hidden="true">→</span></a></li>
+            </ul>
+          </aside>
+
+          <div class="intro">
+            <h2 class="lede">Trying to leave a footprint on 6G before it&nbsp;ships.</h2>
+
+            <p>I'm a Ph.D. student in Electrical &amp; Computer Engineering at Worcester Polytechnic Institute, where I work with Prof. Christo Kurisummoottil Thomas in the <a href="https://github.com/THE-TRAIN-LAB" target="_blank" rel="noopener">TRAIN Lab</a> (Trustworthy and Resilient AI and Networks).</p>
+
+            <p>6G is being designed with AI built into every part of the network, from the radio receiver to the scheduler. That AI is powerful but brittle: a model trained under one set of conditions can quietly fail when the channel, the traffic or the environment changes, and it is often hard to tell why it made a decision in the first place. My research is about making AI-native wireless networks trustworthy and resilient: understanding what actually drives their behavior, catching trouble before performance collapses, and making decisions that still hold up when the world shifts. Along the way I borrow tools from causal inference, machine learning, and topology.</p>
+
+            <p>I'm always glad to hear from people working on trustworthy AI, AI-native RAN, or 6G.</p>
+
+            <div class="block">
+              <h3 class="label">Research interests</h3>
+              <ul class="chips">
+                <li>AI-native 6G</li>
+                <li>Trustworthy AI</li>
+                <li>Network resilience</li>
+                <li>Causal inference</li>
+                <li>AI-RAN &amp; O-RAN</li>
+                <li>Distribution shift</li>
+                <li>Topological data analysis</li>
+              </ul>
+            </div>
+
+            <div class="block">
+              <h3 class="label">News</h3>
+              <ul class="news">
+                <li>
+                  <time datetime="2026-11">Nov 2026</time>
+                  <p>Became President of the Iranian Association at WPI.</p>
+                </li>
+                <li>
+                  <time datetime="2026-10">Oct 2026</time>
+                  <p>Released the code, data and results for our causal RAN scheduling paper <a href="https://github.com/THE-TRAIN-LAB/H-SCM-scheduling" target="_blank" rel="noopener">on GitHub</a>.</p>
+                </li>
+                <li>
+                  <time datetime="2025-08">Aug 2025</time>
+                  <p>Started my Ph.D. in Electrical &amp; Computer Engineering at WPI.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ======================== PUBLICATIONS ======================== -->
+      <section class="tab" data-tab="publications" aria-label="Publications">
+        <div class="section-head">
+          <h2>Publications</h2>
+          <a class="aside-link" href="https://scholar.google.com/citations?user=YiA-ZMUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+        </div>
+
+        <ol class="pubs">
+          <li class="pub">
+            <span class="pub-year">2026</span>
+            <div class="pub-body">
+              <span class="badge">Under review</span>
+              <h3 class="pub-title">From Confounding to Counterfactuals: A Cross-Layer Causal Model for RAN Scheduling</h3>
+              <p class="pub-authors"><strong>Artin Elhamirad</strong>, Christo Kurisummoottil Thomas, Ali Tajer</p>
+              <p class="pub-venue">IEEE International Conference on Communications (ICC)</p>
+              <p class="actions">
+                <a class="btn" href="https://github.com/THE-TRAIN-LAB/H-SCM-scheduling" target="_blank" rel="noopener">Code</a>
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ============================= CV ============================= -->
+      <section class="tab" data-tab="cv" aria-label="CV">
+        <div class="section-head">
+          <h2>Curriculum Vitae</h2>
+          <span class="aside-note">Updated November 2026</span>
+        </div>
+
+        <div class="cv-row">
+          <h3 class="label">Education</h3>
+          <div>
+            <div class="cv-item">
+              <div class="cv-line">
+                <strong>Ph.D., Electrical &amp; Computer Engineering</strong>
+                <span class="cv-when">Aug 2025 – Present</span>
+              </div>
+              <p>Worcester Polytechnic Institute, Worcester, MA</p>
+              <p class="muted">GPA 4.00 / 4.00</p>
+            </div>
+            <div class="cv-item">
+              <div class="cv-line">
+                <strong>B.Sc., Electrical Engineering</strong>
+                <span class="cv-when">Sep 2020 – Jun 2025</span>
+              </div>
+              <p>Shahid Beheshti University, Tehran, Iran</p>
+              <p class="muted">GPA 3.61 / 4.00 · Minor in Computer Engineering (GPA 3.72 / 4.00)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <h3 class="label">Teaching</h3>
+          <div>
+            <div class="cv-group">
+              <p class="cv-org">Worcester Polytechnic Institute</p>
+              <div class="cv-item">
+                <div class="cv-line">
+                  <strong>ECE 2049 · Embedded Computing in Engineering Design</strong>
+                </div>
+                <p class="muted">Teaching Assistant. Design of embedded systems on small computing platforms with tight time, memory and power budgets.</p>
+              </div>
+              <div class="cv-item">
+                <div class="cv-line">
+                  <strong>ECE 2311 · Continuous-Time Signal and System Analysis</strong>
+                </div>
+                <p class="muted">Teaching Assistant. Time- and frequency-domain analysis of signals and linear systems: convolution, Fourier series and transforms, and the Laplace transform.</p>
+              </div>
+            </div>
+
+            <div class="cv-group">
+              <p class="cv-org">Shahid Beheshti University</p>
+              <div class="cv-item">
+                <div class="cv-line">
+                  <strong>Data Structures</strong>
+                  <span class="cv-when">Fall 2023, Spring 2024</span>
+                </div>
+                <p class="muted">Teaching Assistant. Course handouts and problem design.</p>
+              </div>
+              <div class="cv-item">
+                <div class="cv-line">
+                  <strong>Advanced Programming</strong>
+                  <span class="cv-when">Spring 2022, Fall 2023</span>
+                </div>
+                <p class="muted">Teaching Assistant and head of problem design.</p>
+              </div>
+              <div class="cv-item">
+                <div class="cv-line">
+                  <strong>Algorithm Design</strong>
+                  <span class="cv-when">Spring 2022</span>
+                </div>
+                <p class="muted">Teaching Assistant. Problem design.</p>
+              </div>
+              <div class="cv-item">
+                <div class="cv-line">
+                  <strong>Logic Circuits</strong>
+                  <span class="cv-when">Fall 2022, Spring 2023</span>
+                </div>
+                <p class="muted">Teaching Assistant. Course handouts.</p>
+              </div>
+              <div class="cv-item">
+                <div class="cv-line">
+                  <strong>Differential Equations</strong>
+                  <span class="cv-when">Spring 2024</span>
+                </div>
+                <p class="muted">Teaching Assistant. Problem design.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <h3 class="label">Service &amp; leadership</h3>
+          <div>
+            <div class="cv-item">
+              <div class="cv-line">
+                <strong>President, Iranian Association at WPI</strong>
+                <span class="cv-when">Nov 2026 – Present</span>
+              </div>
+            </div>
+            <div class="cv-item">
+              <div class="cv-line">
+                <strong>Reviewer, IEEE Vehicular Technology Conference (VTC 2027)</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <span>Artin Elhamirad · Worcester, MA</span>
+      <span>Last updated November 2026</span>
+    </footer>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
